@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería weD Precolombina del Litoral Ecuatoriano: Reinterpretaciones Digitales de la Iconografía Precolombina del Ecuador</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div>
+                <h1>Galería 3D Precolombina del Litoral Ecuatoriano</h1>
+                <p class="subtitle">Reinterpretaciones Digitales de la Iconografía Precolombina del Ecuador</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Obras Digitales</h2>
+            <div class="artifacts-list">
+                <div class="artifact-item active" data-id="1">
+                    <div class="artifact-title">Venus de Valdivia</div>
+                    <div class="artifact-culture">Cultura Valdivia (3500-1800 a.C.)</div>
+                </div>
+                <div class="artifact-item" data-id="2">
+                    <div class="artifact-title">Sello Cilíndrico</div>
+                    <div class="artifact-culture">Cultura Jama Coaque (1500-500 a.C.)</div>
+                </div>
+                <div class="artifact-item" data-id="3">
+                    <div class="artifact-title">Músico Jama-Coaque</div>
+                    <div class="artifact-culture">Cultura Jama Coaque (400 a.C.-500 d.C.)</div>
+                </div>
+                <div class="artifact-item" data-id="4">
+                    <div class="artifact-title">Jaguar Tolita</div>
+                    <div class="artifact-culture">Cultura Tolita (500 a.C.-800 d.C.)</div>
+                </div>
+                <div class="artifact-item" data-id="5">
+                    <div class="artifact-title">Figura ornitomorfa</div>
+                    <div class="artifact-culture">Cultura Jama Coaque (800-1532 d.C.)</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="rotate-btn" class="btn btn-primary">
+                    <span>▶</span> Rotar
+                </button>
+                <button id="reset-btn" class="btn btn-secondary">
+                    ↺ Reiniciar
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="viewer-container">
+                <canvas id="three-canvas"></canvas>
+            </div>
+
+            <div class="info-panel">
+                <h2 class="info-title" id="artifact-name">Venus de Valdivia</h2>
+                <div class="info-grid">
+                    <div class="info-section">
+                        <h3>Descripción</h3>
+                        <p id="artifact-description">Reinterpretación digital de la famosa figurilla femenina de la cultura Valdivia, explorando sus formas geométricas y simetrías.</p>
+                    </div>
+                    <div class="info-section">
+                        <h3>Simbolismo</h3>
+                        <p id="artifact-symbolism">Representación de fertilidad y culto a la madre tierra</p>
+                    </div>
+                    <div class="info-section">
+                        <h3>Geometría</h3>
+                        <p id="artifact-geometry">Simetría bilateral con proporciones áureas</p>
+                    </div>
+                    <div class="info-section">
+                        <h3>Materiales Originales</h3>
+                        <p id="artifact-materials">Cerámica con pigmentos naturales</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="footer-title">Reflexión Cultural y Digital</h2>
+            <p class="footer-text">
+                Esta galería explora la relación entre el patrimonio del Ecuador 
+                y las expresiones artísticas contemporáneas, fomentando una reflexión crítica sobre 
+                la digitalización del patrimonio cultural y el (neo)extractivismo digital.
+                <br><br>
+                © 2025 JeanMadara. Este proyecto está licenciado bajo la Licencia MIT.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Cargar librerías de terceros -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.min.js"></script>
+    
+    <!-- Cargar scripts del proyecto -->
+    <script src="js/artifacts-data.js"></script>
+    <script src="js/three-setup.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
