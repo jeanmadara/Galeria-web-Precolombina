@@ -4,6 +4,9 @@
 ## Descripción
 Galería web interactiva que exhibe obras de arte digitales inspiradas en la rica iconografía precolombina de las culturas del litoral ecuatoriano.
 
+## Demo
+[Ver demo en vivo](https://jeanmadara.github.io/Galeria-web-Precolombina/)
+
 ## Estructura del Proyecto
 - `index.html` - Página principal
 - `css/styles.css` - Estilos del sitio
@@ -32,4 +35,5 @@ Galería web interactiva que exhibe obras de arte digitales inspiradas en la ric
 - JeanMadara
 
 ## Licencia
+
 MIT
